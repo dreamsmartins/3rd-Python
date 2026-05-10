@@ -1,11 +1,7 @@
 {
-	"folders": [
-		{
-			"path": "."
-		},
-		{
-			"path": "Datacamp learning"
-		}
-	],
-	"settings": {}
+    "folders": [
+        {
+            "path": "../ec2-assignments"
+        }
+    ]
 }
